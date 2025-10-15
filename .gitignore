@@ -1,0 +1,85 @@
+# ============================================================
+# FRONTEND (React + Node)
+# ============================================================
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+frontend/coverage/
+frontend/build/
+frontend/.DS_Store
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ============================================================
+# BACKEND (.NET / Visual Studio)
+# ============================================================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Build artifacts
+*.dll
+*.exe
+*.app
+*.dbmdl
+*.pdb
+*.cache
+*.config
+*.bak
+*.log
+*.vspscc
+*.vssscc
+*.nupkg
+*.snupkg
+*.publish.xml
+*.pubxml.user
+*.Publish.xml
+*.PublishSettings
+publish/
+wwwroot/
+
+# Entity Framework
+# (Giữ lại Migrations — KHÔNG ignore)
+# Migrations/
+
+# Database local files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Secrets & Config
+secrets.json
+appsettings.Development.json
+appsettings.Production.json
+
+# ============================================================
+# GENERAL (applies to all)
+# ============================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
